@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Pro - Sistema de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Minha Agenda</h1>
+            <p class="subtitle">Gestão Profissional de Tarefas</p>
+        </header>
+
+        <section class="task-form">
+            <input type="text" id="taskTitle" placeholder="Título da tarefa..." required>
+            <input type="date" id="taskDate" required>
+            <button id="addBtn">Adicionar</button>
+        </section>
+
+        <section class="task-list-container">
+            <ul id="taskList"></ul>
+        </section>
+
+        <footer class="privacy-footer">
+            <hr>
+            <p><small>Respeito à LGPD: Seus dados são armazenados localmente no seu navegador.</small></p>
+            <button id="clearData" class="secondary-btn">Limpar Meus Dados</button>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
